@@ -1,4 +1,10 @@
-# migration
+# Dev
+
+## Rails
+
+- `rails _6.1.4.4_ new uber-rails-react --api --skip-bundle`
+
+## base migration
 
 - create
   - restaurants 店舗
@@ -7,6 +13,12 @@
   - orders 注文
 
 xxx_create_line_foods.rb
+
+- rails g migration CreateRestaurants
+- rails g migration CreateFoods
+- rails g migration CreateLineFoods
+- rails g migration CreateOrders
+
 
 `t.references :food, null: false, foreign_key: true`
 
