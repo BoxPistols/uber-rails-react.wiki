@@ -1,5 +1,3 @@
-# Dev
-
 ## Rails
 
 - `rails _6.1.4.4_ new uber-rails-react --api --skip-bundle`
