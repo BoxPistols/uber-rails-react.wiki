@@ -6,7 +6,9 @@
   - line_foods　　仮注文
   - orders 注文
 
-## t.references :food, null: false, foreign_key: true
+xxx_create_line_foods.rb
+
+`t.references :food, null: false, foreign_key: true`
 
 - 外部キーを定義
   - モデル間のリレーションを辿る際の基準となるキー
