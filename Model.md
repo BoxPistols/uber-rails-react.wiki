@@ -1,0 +1,1 @@
+- touch app/models/restaurant.rb
